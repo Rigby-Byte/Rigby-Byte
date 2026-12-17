@@ -19,7 +19,7 @@
 
 <h2 align="center">Know About Me</h2>
 
-<img align="left" src="Foto1.png" width="30%" alt="Foto1.png">
+<img align="left" src="marin.png" width="30%" alt="marin.png">
 
 <h3>&nbsp;&nbsp;&nbsp;&nbsp;Hey there! I'm Karthick</h3>
 
