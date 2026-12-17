@@ -1,65 +1,74 @@
-<div align="center">
-  <img src="./banner.png" width="100%" />
-</div>
+<!-- Cambia "TU_USUARIO", los enlaces "#" y cada imagen "TU IMAGEN" -->
+
+<!-- BANNER -->
+<p align="center">
+  <img src="banner.png" width="100%" alt="banner.png">
+</p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8C9197&width=435&lines=%3E+Ignition+Sequence+Initiated;%3E+Engine+Running+On+Bad+Decisions;%3E+Somehow+It+Compiles)](https://git.io/typing-svg)
 
-
----
-
-<h3>About me</h3>
-
-<table width="100%">
-<tr>
-<td width="70%" valign="top">
-
-| | |
-|---|---|
-| 🖥️ | **Windows User** |
-| 🔭 | Currently working on personal projects |
-| 🚀 | **KBProyect** |
-| 🤖 | Discord Bot Creator |
-
-</td>
-<td width="30%" align="center" valign="middle">
-  <img src="55f6b5d2aa75968114027f147598f0c1.png" width="170" alt="Pixel art avatar"/>
-</td>
-</tr>
-</table>
-
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- SOCIAL LINKS -->
-<div align="center">
-  <a href="https://discord.com/users/" title="Discord: rigby.x">
-    <img src="assets/social/discord.svg" width="52" height="52" alt="Discord"/>
-  </a>
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%98%85_STARS-11-000000?style=for-the-badge&labelColor=000000" alt="Stars 11">
   &nbsp;&nbsp;
-  <a href="https://github.com/Rigby-Byte/KBnorth" title="GitHub"/>
-    <img src="assets/social/github.svg" width="52" height="52" alt="GitHub"/>
-  </a>
+  <img src="https://img.shields.io/badge/%E2%91%82_FORKS-0-000000?style=for-the-badge&labelColor=000000" alt="Forks 0">
   &nbsp;&nbsp;
-  <a href="https://modrinth.com/user/izRixvo" title="Modrinth: izRixvo">
-    <img src="assets/social/modrinth.svg" width="52" height="52" alt="Modrinth"/>
-  </a>
+  <img src="https://img.shields.io/badge/FOLLOWERS-3-000000?style=for-the-badge&labelColor=000000" alt="Followers 3">
+</p>
+
+<br>
+
+<h2 align="center">Know About Me</h2>
+
+<img align="left" src="Foto1.png" width="30%" alt="Foto1.png">
+
+<h3>&nbsp;&nbsp;&nbsp;&nbsp;Hey there! I'm Karthick</h3>
+
+<p align="justify">I'm an AI &amp; Data Science undergrad fueled by sambar and an unhealthy obsession with minimalist dark themes. By day, I pretend to understand the universe. By night, I write Python scripts to automate myself out of doing actual work. When I'm not coding, I'm usually crashing helicopters in GTA V or treating my Clash of Clans village like a highly stressful Fortune 500 company.</p>
+
+<br clear="both">
+
+<hr>
+
+<img align="right" src="Foto1.png" width="18%" alt="Foto1.png">
+
+<h3>Top Projects (built to avoid manual labor)</h3>
+
+<p align="justify">
+  <a href="#"><img src="https://img.shields.io/badge/FILEGHOST-000000?style=for-the-badge&logo=github&logoColor=white" alt="FILEGHOST"></a>&nbsp; Secure file sharing, because some code needs to self-destruct gracefully.
+  <br>
+  <a href="#"><img src="https://img.shields.io/badge/GEN_GHOST_V1-000000?style=for-the-badge&logo=github&logoColor=white" alt="GEN GHOST V1"></a>&nbsp; A Discord bot that manages my server better than I manage my sleep schedule.
+  <br>
+  <a href="#"><img src="https://img.shields.io/badge/QN_DOCS-000000?style=for-the-badge&logo=github&logoColor=white" alt="QN DOCS"></a>&nbsp; RAG-based AI to read text files for me, because reading is hard.
+</p>
+
+<br clear="both">
+<br>
+
+<h2 align="center">Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/Rigby_B09" title="X: @Rigby_B09">
-    <img src="assets/social/x.svg" width="52" height="52" alt="X"/>
-  </a>
-</div>
+  <a href="#"><img src="https://img.shields.io/badge/in_LINKEDIN-000000?style=for-the-badge" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  &nbsp;&nbsp;
+  <a href="#"><img src="https://img.shields.io/badge/%E2%AD%B3_RESUME-000000?style=for-the-badge" alt="Resume"></a>
+</p>
 
+<blockquote>
+  <p>Code is never finished. It only becomes slightly less terrible over time.</p>
+</blockquote>
 
+<blockquote>
+  <p>Every commit I make is essentially just a small, desperate apology to my future self. Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard.</p>
+</blockquote>
+
+<br>
+
+<h2 align="center">Contribution</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&custom_title=Synax!%27s%20Contribution%20Graph&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=8b949e&hide_border=true&days=10" width="100%" alt="Synax!'s Contribution Graph">
+</p>
 
