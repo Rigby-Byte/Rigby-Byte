@@ -21,9 +21,10 @@
 
 <img align="left" src="marin.png" width="30%" alt="marin.png">
 
-<h3>&nbsp;&nbsp;&nbsp;&nbsp;Hey there! I'm Karthick</h3>
+<h3>&nbsp;&nbsp;&nbsp;&nbsp;Hey! I'm Rixvo</h3>
 
-<p align="justify">I'm an AI &amp; Data Science undergrad fueled by sambar and an unhealthy obsession with minimalist dark themes. By day, I pretend to understand the universe. By night, I write Python scripts to automate myself out of doing actual work. When I'm not coding, I'm usually crashing helicopters in GTA V or treating my Clash of Clans village like a highly stressful Fortune 500 company.</p>
+<p align="justify">I like coding, breaking things (mostly in Minecraft), tweaking stuff that probably doesn't need tweaking, and occasionally pretending I'm an F1 engineer. Usually somewhere between Python, games, and fixing problems I created myself.</p>
+
 
 <br clear="both">
 
@@ -44,7 +45,7 @@
 <br clear="both">
 <br>
 
-<h2 align="center">Connect</h2>
+<h2 align="center">Social</h2>
 
 <p align="center">
   <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -56,19 +57,11 @@
   <a href="#"><img src="https://img.shields.io/badge/%E2%AD%B3_RESUME-000000?style=for-the-badge" alt="Resume"></a>
 </p>
 
-<blockquote>
-  <p>Code is never finished. It only becomes slightly less terrible over time.</p>
-</blockquote>
-
-<blockquote>
-  <p>Every commit I make is essentially just a small, desperate apology to my future self. Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard.</p>
-</blockquote>
-
 <br>
 
 <h2 align="center">Contribution</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&custom_title=Synax!%27s%20Contribution%20Graph&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=8b949e&hide_border=true&days=10" width="100%" alt="Synax!'s Contribution Graph">
+  <img src="Manga.png">
 </p>
 
